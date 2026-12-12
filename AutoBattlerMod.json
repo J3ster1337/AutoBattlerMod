@@ -3,10 +3,10 @@
   "name": "AutoBattlerMod",
   "author": "Jester",
   "description": "Adds a customizable relic that auto-plays your potions and cards at the start of each turn, with configurable energy/card bonuses. Supports multiplayer.",
-  "version": "v1.0.1",
+  "version": "v1.0.2",
   "has_pck": true,
   "has_dll": true,
-  "min_game_version": "0.111.0",
+  "min_game_version": "0.115.0",
   "dependencies": [
     {
       "id": "BaseLib",

@@ -23,5 +23,6 @@ public partial class AutoBattlerMod : Node
         ModConfigRegistry.Register(ModId, new ModConfig());
 
         StartingRelicsPatch.PatchStartingRelics(harmony);
+        AutoPickPatch.PatchCardSelectorStack(harmony);
     }
 }
